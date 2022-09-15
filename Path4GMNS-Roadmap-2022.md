@@ -6,4 +6,4 @@
 - [ ] [Simulation module](https://github.com/asu-trans-ai-lab/DLSim-MRM/blob/main/src/python/DLSim.py)
 
 ## Automation
-- [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to PyPI.
+- [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
