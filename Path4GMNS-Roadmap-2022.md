@@ -10,5 +10,5 @@
 
 ## Documentation
 
-- [ ] Separate user manual from README and build a dedicate one using [Sphinx](https://www.sphinx-doc.org/en/master/).
-- [ ] Add figurative illustration on the architectures of Path4GMNS and DTALite.
+- [X] Separate user manual from README and build a dedicate one using [Sphinx](https://www.sphinx-doc.org/en/master/).
+- [X] Add figurative illustration on the architectures of Path4GMNS and DTALite.
