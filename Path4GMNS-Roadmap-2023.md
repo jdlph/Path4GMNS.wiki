@@ -1,9 +1,11 @@
 ## New Functionalities
 - [X] [Simulation module](https://github.com/jdlph/Path4GMNS/blob/dev/path4gmns/simulation.py).
-- [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
 - [ ] Load and convert [networks of the TNTP format](https://github.com/bstabler/TransportationNetworks) to networks complying with GMNS.
 - [ ] Output trajectories following the format of [Kepler trip layer](https://docs.kepler.gl/docs/user-guides/c-types-of-layers/k-trip).
 - [ ] [Queueing-based volume delay function](https://www.sciencedirect.com/science/article/pii/S277258632200017X) as an alternative to the classic BPR function.
+
+## Code Optimization and Performance Enhancement
+- [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
 
 ## Automation
 - [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
