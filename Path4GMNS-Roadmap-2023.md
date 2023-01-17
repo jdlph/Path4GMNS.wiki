@@ -7,5 +7,8 @@
 ## Code Optimization and Performance Enhancement
 - [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
 
+## Documentation
+- [ ] remove the legacy way of loading demand and zone info in use cases.
+
 ## Automation
 - [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
