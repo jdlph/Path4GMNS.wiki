@@ -5,7 +5,7 @@
 - [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
 
 ## Data
-- [ ] Prepare a clear sample data set
+- [ ] Prepare a clear sample data set with consistent length and speed units for link.csv
 
 ## Documentation
 - [ ] Remove the legacy way of loading demand and zone info in [use cases](https://path4gmns.readthedocs.io/en/latest/usecases.html) to be consistent with the [tutorial](https://github.com/jdlph/Path4GMNS/blob/dev/tests/tutorial.ipynb).
