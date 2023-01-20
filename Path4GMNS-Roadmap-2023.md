@@ -1,14 +1,18 @@
+## Automation
+- [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
+
+## Code Optimization and Performance Enhancement
+- [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
+
+## Data
+- [ ] Prepare a clear sample data set
+
+## Documentation
+- [ ] Remove the legacy way of loading demand and zone info in [use cases](https://path4gmns.readthedocs.io/en/latest/usecases.html) to be consistent with the [tutorial](https://github.com/jdlph/Path4GMNS/blob/dev/tests/tutorial.ipynb).
+
 ## New Functionalities
 - [X] [Simulation module](https://github.com/jdlph/Path4GMNS/blob/dev/path4gmns/simulation.py).
 - [ ] Load and convert [networks of the TNTP format](https://github.com/bstabler/TransportationNetworks) to networks complying with GMNS.
 - [ ] Output trajectories following the format of [Kepler trip layer](https://docs.kepler.gl/docs/user-guides/c-types-of-layers/k-trip).
 - [ ] [Queueing-based volume delay function](https://www.sciencedirect.com/science/article/pii/S277258632200017X) as an alternative to the classic BPR function.
 
-## Code Optimization and Performance Enhancement
-- [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
-
-## Documentation
-- [ ] Remove the legacy way of loading demand and zone info in [use cases](https://path4gmns.readthedocs.io/en/latest/usecases.html) to be consistent with the [tutorial](https://github.com/jdlph/Path4GMNS/blob/dev/tests/tutorial.ipynb).
-
-## Automation
-- [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
