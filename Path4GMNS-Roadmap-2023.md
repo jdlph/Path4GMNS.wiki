@@ -2,7 +2,7 @@
 - [ ] Use GitHub Actions to automatically conduct tests across platforms (x86_64: Windows, Linux, macOS; arm64: macOS) and package publishing to [PyPI](https://pypi.org/project/path4gmns/).
 
 ## Code Optimization and Performance Enhancement
-- [ ] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
+- [X] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
 
 ## Data
 - [X] Prepare a clean sample data set with consistent length and speed units for link.csv
