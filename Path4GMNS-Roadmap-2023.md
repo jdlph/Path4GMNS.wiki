@@ -3,6 +3,7 @@
 
 ## Code Optimization and Performance Enhancement
 - [X] Optimize the [C++ path engine](https://github.com/jdlph/Path4GMNS/blob/master/engine/path_engine.cpp).
+- [ ] Conduct code optimization per [openDTA](https://github.com/jdlph/openDTA)
 
 ## Data
 - [X] Prepare a clean sample data set with consistent length and speed units for link.csv
