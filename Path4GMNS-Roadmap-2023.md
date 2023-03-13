@@ -18,3 +18,5 @@
 - [ ] [Queueing-based volume delay function](https://www.sciencedirect.com/science/article/pii/S277258632200017X) as an alternative to the classic BPR function.
 - [ ] Incorporate computation graph (CG) into the column generation module.
 
+## Others
+- [ ] Remove legacy naming.
